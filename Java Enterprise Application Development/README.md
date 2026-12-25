@@ -1,106 +1,31 @@
 # Java Enterprise Application Development (MCA Semester III)
 
-A structured repository containing coursework, practical programs, core language concepts, and enterprise Java demonstrations for **MCA Semester III - Java Enterprise Application Development**.
+Coursework, practical programs, and enterprise Java demonstrations for **MCA Semester III — Java Enterprise Application Development**.
 
----
+## Modules
 
-## Repository Directory Structure
+| Module | Topics Covered | Highlights |
+| --- | --- | --- |
+| [`Unit-01`](Unit-01/) | Core Java fundamentals, array reflection, JLS rules, strings, matrices | `ArrayClass`, `Myths`, `StringCompression`, `NORM`, `Unit1Runner` |
+| [`Unit-02`](Unit-02/) | Exception handling, Collections, inner classes, overriding, multithreading | `CustomException`, `CollectionsArrayList`, `PVRScreenBooking`, `ThreadRace` |
+| [`Unit-03`](Unit-03/) | JavaBeans introspection, dynamic class loading, JSP, SQLite JDBC, Maven | `BeanIntrospectionExample`, `JSP/`, `SqliteExample01`, `mavenproject1/` |
+| [`AdaptorPatternDemo`](AdaptorPatternDemo/) | Structural design pattern (Adapter) | `MediaPlayer`, `MediaAdapter`, `AudioPlayer`, `AdapterPatternDemo` |
+| [`DataStructures`](DataStructures/) | Arrays, strings, and linked list problems | `ArrayIntersection`, `FirstNonRepeating`, `RemoveDuplicates`, `ReverseLinkedList02` |
+| [`JDBC Practice`](JDBC%20Practice/) | PostgreSQL database connectivity with JDBC | `Demo.java` |
+| [`Java Hackathon`](Java%20Hackathon/) | Payment gateway simulation using `Serializable` JavaBeans | `UserBean`, `PaymentBean`, `TransactionBean`, `NotificationBean`, `PaymentGateway` |
 
-```text
-Java Enterprise Application Development/
-├── .gitignore               # Comprehensive Git ignore rules for Java, IDEs, and OS files
-├── README.md                # Repository documentation & guide
-└── src/                     # Source code directory
-    └── programs/               # Unit 1: Java Fundamentals & Core Language Concepts
-        ├── ArrayClass.java         # Array reflection, runtime type descriptors & char[] printing
-        ├── Myths.java              # Java language specification myths vs facts
-        ├── Practice.java           # Source file compilation rules & multiple top-level classes
-        ├── StringCompression.java  # Run-Length Encoding (RLE) string algorithm with StringBuilder
-        └── Unit1Runner.java        # Interactive master CLI menu runner for Unit 1 modules
+## Getting Started
+
+### Prerequisites
+- **JDK 17+**
+- **Maven** (for `Unit-03/mavenproject1`)
+- **JDBC Drivers** (PostgreSQL / SQLite) for database modules
+- **Servlet Container** (e.g., Apache Tomcat) for `Unit-03/JSP`
+
+### Compile & Run
+```bash
+# Example: compile and run Unit 1 interactive runner
+cd "Java Enterprise Application Development/Unit-01"
+javac -d out programs/*.java
+java -cp out programs.Unit1Runner --all
 ```
-
----
-
-## Unit 1: Core Java Concepts & Practical Modules
-
-### 1. Array Reflection & Type Exploration (`ArrayClass.java`)
-- **Key Concepts**:
-  - Runtime class type descriptors: Java encodes array types using specialized internal descriptors (e.g., `[[I` for 2D `int`, `[Ljava.lang.String;` for reference arrays, `[C` for `char[]`).
-  - Overloaded `PrintStream.println(char[])` prints character sequences directly, whereas string concatenation (`"" + charArray`) invokes standard `Object.toString()` returning array references (`[C@hashcode`).
-  - Arrays content inspection using `java.util.Arrays.toString()`.
-
-### 2. Java Language Specification Myths vs Facts (`Myths.java`)
-- **Key Concepts**:
-  - **Implicit Primitive Widening**: In Java, `char` is a 16-bit unsigned integer (Unicode code point), so assigning `char` to `int` is a valid implicit widening conversion (JLS 5.1.2).
-  - **Array `toString()` Mechanics**: Invoking `arr.toString()` prints memory type hash descriptors. Formatting array contents requires `Arrays.toString()`.
-  - **Declaration Syntax Options**: Both `int[] x` and `int x[]` are valid Java syntax, with `int[] x` being the preferred standard style.
-
-### 3. Source File Compilation Rules (`Practice.java`)
-- **Key Concepts**:
-  - A single `.java` file can contain multiple top-level non-public (package-private) classes.
-  - At most **one** class per file can be declared `public`.
-  - The name of the `public` class **must match** the filename (`Practice.java` -> `public class Practice`).
-  - Compiling `Practice.java` generates separate bytecode files for every class: `Practice.class`, `ClassA.class`, and `ClassB.class`.
-
-### 4. String Compression Algorithm (`StringCompression.java`)
-- **Key Concepts**:
-  - Implements **Run-Length Encoding (RLE)** compression using `StringBuilder`.
-  - **Time Complexity**: $\mathcal{O}(N)$ where $N$ is the length of the string.
-  - **Space Complexity**: $\mathcal{O}(N)$ for building the output.
-  - Returns the original string if the compressed result is not strictly shorter.
-  - Handles boundary conditions: `null`, empty string `""`, single-character strings, and uncompressible patterns (`"abcdef"`).
-
-### 5. Master Interactive Runner (`Unit1Runner.java`)
-- Provides an interactive command-line interface (CLI) menu to execute any Unit 1 program individually or run all demonstrations in sequence (`--all`).
-
----
-
-## How to Compile and Run
-
-### Option 1: Command Line (CLI)
-
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/your-username/Java-Enterprise-Application-Development.git
-   cd "Java-Enterprise-Application-Development"
-   ```
-
-2. **Compile All Source Files**:
-   ```bash
-   javac -d out src/programs/*.java
-   ```
-
-3. **Run Individual Programs**:
-   ```bash
-   # Run Array Class Demonstration
-   java -cp out programs.ArrayClass
-
-   # Run Java Myths vs Facts
-   java -cp out programs.Myths
-
-   # Run Multiple Class Practice
-   java -cp out programs.Practice
-
-   # Run String Compression
-   java -cp out programs.StringCompression
-   ```
-
-4. **Run via Master Interactive Menu**:
-   ```bash
-   java -cp out programs.Unit1Runner
-   ```
-
-5. **Run All Unit 1 Modules in Batch Mode**:
-   ```bash
-   java -cp out programs.Unit1Runner --all
-   ```
-
----
-
-### Option 2: IDE (IntelliJ IDEA / Eclipse / VS Code)
-
-1. Open the project root directory in your favorite Java IDE.
-2. Mark `src/` as the **Sources Root** (`Right click src directory -> Mark Directory as -> Sources Root` in IntelliJ IDEA).
-3. Open any `.java` file in `src/programs/` and click **Run**.
-
----
