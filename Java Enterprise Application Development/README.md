@@ -1,14 +1,10 @@
 # Java Enterprise Application Development (MCA Semester III)
 
-![Java](https://img.shields.io/badge/Java-17%2B-orange?style=for-the-badge&logo=openjdk)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-![Academic Unit](https://img.shields.io/badge/Course-MCA%20Sem%20III-blue?style=for-the-badge)
-
 A structured repository containing coursework, practical programs, core language concepts, and enterprise Java demonstrations for **MCA Semester III - Java Enterprise Application Development**.
 
 ---
 
-## 📁 Repository Directory Structure
+## Repository Directory Structure
 
 ```text
 Java Enterprise Application Development/
@@ -25,7 +21,7 @@ Java Enterprise Application Development/
 
 ---
 
-## 📚 Unit 1: Core Java Concepts & Practical Modules
+## Unit 1: Core Java Concepts & Practical Modules
 
 ### 1. Array Reflection & Type Exploration (`ArrayClass.java`)
 - **Key Concepts**:
@@ -59,7 +55,7 @@ Java Enterprise Application Development/
 
 ---
 
-## 🚀 How to Compile and Run
+## How to Compile and Run
 
 ### Option 1: Command Line (CLI)
 
@@ -108,43 +104,3 @@ Java Enterprise Application Development/
 3. Open any `.java` file in `src/programs/` and click **Run**.
 
 ---
-
-## 📊 Sample Execution Output
-
-```text
->>> Running All Unit 1 Demonstrations <<<
-
-==================================================
-   Unit 1: Array Reflection & Type Exploration    
-==================================================
-
-[1] Runtime Class Type Descriptors:
- - 2D int array (int[][])     : [[I
- - String array (String[])    : [Ljava.lang.String;
- - Char array (char[])        : [C
-
-[2] Character Array Printing Behavior:
- - Direct PrintStream (char[]) : Java EAD
- - String Concatenation        : [C@251a69d7
-
-[3] Array Content Inspection:
- - Default String[] elements   : [null, null, null, null, null]
- - Formatted char[] elements   : [J, a, v, a,  , E, A, D]
-==================================================
-
-==================================================
-     Unit 1: String Compression Demonstration     
-==================================================
-Input: "aabcccccaaa"   | Result: "a2b1c5a3"     
-Input: "abcdef"        | Result: "abcdef"       
-Input: "aabbcc"        | Result: "aabbcc"       
-Input: "aaaaa"         | Result: "a5"           
-==================================================
-```
-
----
-
-## 📝 License & Attribution
-
-Developed for academic coursework in **MCA Semester III: Java Enterprise Application Development**.  
-Open source under the [MIT License](LICENSE) (or academic free use).
