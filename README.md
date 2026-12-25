@@ -1,19 +1,24 @@
-# Core-Java-Programs
-All the programs I have worked on pertain to the Java programming language.
+# Core Java Programs
 
-## 🎯 Purpose
-This repository helps me maintain consistency in practicing Java daily. 
-It serves as a personal knowledge hub where I store solutions I have written and can revisit anytime for interview preparation or future Java projects.
+A collection of Java programs written to strengthen core programming concepts and support interview preparation.
 
-## 📂 Repository Structure
-| Folder            | Description |
-|------------------|-------------|
-| Arrays           | Array operations – insert, delete, reverse, search, rotate |
-| Strings          | String manipulation – palindrome, anagram, count chars, etc. |
-| Patterns         | Star and number pattern programs frequently asked in interviews |
-| Learning Phase   | Basic syntax – loops, conditionals, functions, OOP practice |
+## Repository Structure
 
-## 🛠 Technologies Used
-- Java 8+
-- JDK (any version is fine)
-- IDE: VS Code / IntelliJ / Eclipse
+| Directory | Contents |
+|-----------|----------|
+| `Arrays` | Insertion, deletion, reversal, searching and rotation |
+| `Strings` | Palindromes, anagrams and character counting |
+| `Patterns` | Star and number patterns |
+| `Learning Phase` | Syntax, control flow, methods and object-oriented programming |
+
+## Requirements
+
+- JDK 8 or later
+- Any Java IDE or text editor
+
+## Usage
+
+Compile and run a program from its directory:
+
+    javac FileName.java
+    java FileName
